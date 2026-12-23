@@ -1,0 +1,4 @@
+# Optional dependencies only if regenerating the authored PDF assets:
+reportlab==4.4.9
+python-pptx==1.0.2
+# Also requires LibreOffice (soffice) to export deck.pptx to deck.pdf.

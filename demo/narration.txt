@@ -1,0 +1,20 @@
+Scene 1 - Introduction
+Welcome to Paycheque Finder, our PS-01 solution for estimating a borrower's sustainable monthly income from one to six months of transaction history. We use a deterministic and statistical pipeline rather than a trained machine learning model. The objective is not to add up every credit. It is to understand which credits are earnings, what remains uncertain, and how much total monthly EMI burden may be affordable.
+
+Scene 2 - Transaction meaning
+A bank statement records money movement, not the economic reason behind it. A salary credit is different from a loan disbursement. A transfer between two accounts owned by the same person is not new income. A supplier refund returns a previous payment. Customer receipts may be business turnover rather than profit. Cash deposits are especially ambiguous because the statement may not tell us where the cash came from. Our classifier applies exclusion rules first and keeps uncertain credits out of the income total.
+
+Scene 3 - Estimation pipeline
+The pipeline begins by parsing the organiser's exact JSONL format. It normalizes dates and amounts, then classifies each transaction using direction and narration patterns. It identifies salary, gig payouts, wages, commissions, business receipts, refunds, own-account transfers, supplier costs and EMI debits. The estimator builds monthly earning figures, combines the mean and median to reduce sensitivity to an exceptional month, and lowers its conservative estimate when there is little history or high variability. The truth block is not available to this inference path.
+
+Scene 4 - Synthetic generator
+The generator creates one hundred distinct synthetic people across eight profiles: salaried workers with side gigs, delivery partners, home-based tailors, kirana shops, seasonal labourers, commission salespeople, small traders and service providers. Each case contains one to six calendar months and at least fifteen transactions in every represented month. The histories include UPI, cash, NEFT and IMPS credits, household spending, business input costs, existing EMI, and confusing inflows such as loan disbursements, refunds and own-account transfers. A fixed seed makes the cases reproducible.
+
+Scene 5 - English explanation screen
+This is the borrower and reviewer explanation screen. The first panel shows estimated stable monthly income and a conservative lower bound. The repayment panel separates existing EMI from the maximum total EMI ceiling and the remaining headroom for a new facility. The monthly section shows how estimated earnings changed over the observed period. The evidence table lists the transactions used or excluded and explains each decision. The figures are illustrative outputs from synthetic cases, not a credit approval.
+
+Scene 6 - Hindi explanation screen
+The same evidence can be viewed in Hindi. The language switch changes the explanatory labels and decision reasons, while keeping the numeric results and classifications identical. This is important: the borrower-facing explanation is generated from the same estimator output that writes the predictions file. The screen also identifies potentially incomplete date windows and does not automatically double a partial month's credits. A reviewer can inspect the original narration behind each classification.
+
+Scene 7 - Validation and limits
+We run the official checker twice on identical inputs to verify the required CSV format and deterministic output. The current build passes the five supplied examples and scores one hundred out of one hundred on its own generated cases. That score is local to the known synthetic simulator and is not evidence of hidden-case performance. Real statements may have vague narrations, missing account links, cash activity outside the bank and repayments hidden inside generic UPI debits. The prototype is a transparent decision-support baseline. Before real lending use, its rules and coverage must be independently validated on governed, representative data.

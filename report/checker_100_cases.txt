@@ -1,0 +1,16 @@
+bfb_checker 0.9 (draft for review) · PS-01 · /mnt/data/paycheque_finder_submission
+
+1. Package layout
+   ok
+2. Test cases
+   ok
+3. Running your entry
+  run 1: python run.py --input /tmp/bfb-rjrqewjg/cases.jsonl --output /tmp/bfb-rjrqewjg/run1-predictions.csv
+         finished in 2.0 s, exit code 0
+  run 2: python run.py --input /tmp/bfb-rjrqewjg/cases.jsonl --output /tmp/bfb-rjrqewjg/run2-predictions.csv
+         finished in 1.6 s, exit code 0
+   output format ok, deterministic
+   score on these cases: 100.0 / 100   over_lend_rate 0.000, under_lend_rate 0.000, coverage 1.000, degradation_penalty 0.000
+
+
+PASSED

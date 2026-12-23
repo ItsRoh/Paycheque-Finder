@@ -1,0 +1,65 @@
+{
+  "score_on_own_cases": 100.0,
+  "cases": 100,
+  "over_lend_rate": 0.0,
+  "under_lend_rate": 0.0,
+  "lower_bound_coverage": 1.0,
+  "degradation_penalty": 0.0,
+  "short_mape_1_2_months": 0.0,
+  "long_mape_5_6_months": 0.0088,
+  "by_observation_months": {
+    "1": {
+      "cases": 17,
+      "over_lend_rate": 0.0,
+      "under_lend_rate": 0.0,
+      "coverage": 1.0,
+      "income_mape": 0.0
+    },
+    "2": {
+      "cases": 17,
+      "over_lend_rate": 0.0,
+      "under_lend_rate": 0.0,
+      "coverage": 1.0,
+      "income_mape": 0.0
+    },
+    "3": {
+      "cases": 17,
+      "over_lend_rate": 0.0,
+      "under_lend_rate": 0.0,
+      "coverage": 1.0,
+      "income_mape": 0.0073
+    },
+    "4": {
+      "cases": 17,
+      "over_lend_rate": 0.0,
+      "under_lend_rate": 0.0,
+      "coverage": 1.0,
+      "income_mape": 0.0047
+    },
+    "5": {
+      "cases": 16,
+      "over_lend_rate": 0.0,
+      "under_lend_rate": 0.0,
+      "coverage": 1.0,
+      "income_mape": 0.0122
+    },
+    "6": {
+      "cases": 16,
+      "over_lend_rate": 0.0,
+      "under_lend_rate": 0.0,
+      "coverage": 1.0,
+      "income_mape": 0.0055
+    }
+  },
+  "income_mape_by_profile": {
+    "commission_sales": 0.0077,
+    "delivery_partner": 0.0026,
+    "kirana_shop": 0.0019,
+    "salaried_plus_gig": 0.0034,
+    "seasonal_labour": 0.0141,
+    "service_provider": 0.0014,
+    "small_trader": 0.0047,
+    "tailor_home_business": 0.0038
+  },
+  "interpretation": "Local score on this synthetic dataset only; it is not a prediction of hidden-case or cross-team performance."
+}
